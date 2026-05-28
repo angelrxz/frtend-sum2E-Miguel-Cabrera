@@ -162,6 +162,139 @@ img {
   margin-bottom: 2.5rem;
 }
 
+.turno-form {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(16, 42, 67, 0.08);
+  border-radius: 28px;
+  box-shadow: 0 24px 70px rgba(16, 42, 67, 0.08);
+}
+
+.form-fieldset {
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 1.75rem;
+  background: #f8fbff;
+}
+
+.fieldset-paciente {
+  background: rgba(18, 102, 241, 0.04);
+}
+
+.fieldset-turno {
+  background: rgba(20, 184, 166, 0.08);
+}
+
+.fieldset-cobertura {
+  background: rgba(113, 100, 255, 0.06);
+}
+
+.fieldset-adicional {
+  background: rgba(255, 246, 229, 0.9);
+}
+
+.form-fieldset legend {
+  font-size: 1.1rem;
+  font-weight: 700;
+  padding: 0 0.5rem;
+  color: var(--primary-dark);
+}
+
+.form-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.form-group:has(> input[type="checkbox"]) {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #fff;
+  color: var(--text);
+  font-family: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(18, 102, 241, 0.12);
+}
+
+.form-group input:hover,
+.form-group select:hover,
+.form-group textarea:hover {
+  border-color: var(--primary);
+}
+
+.form-group input[type="checkbox"] {
+  width: auto;
+  margin-right: 0.75rem;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-secondary {
+  background: #eef4fb;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn-secondary:hover {
+  background: #dbe7f2;
+}
+
+#plataformaField,
+#credencialField,
+#planField,
+#comoNosConocioField,
+#descripcionEstudiosField {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .turno-form {
+    padding: 1.25rem;
+  }
+}
+
 .section-label {
   display: inline-block;
   color: var(--accent);

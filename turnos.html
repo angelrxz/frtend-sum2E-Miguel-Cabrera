@@ -1,30 +1,206 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Solicitar turno | SaludPlus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="index.html">SaludPlus</a>
-      <nav class="main-nav" aria-label="Menu principal">
+      <nav class="main-nav" aria-label="Menú principal">
         <a href="index.html#inicio">Inicio</a>
         <a href="index.html#especialidades">Especialidades</a>
-        <a href="index.html#medicos">Medicos</a>
+        <a href="index.html#medicos">Médicos</a>
         <a href="index.html#obras-sociales">Obras Sociales</a>
         <a href="index.html#contacto">Contacto</a>
       </nav>
     </div>
   </header>
+
   <main class="section">
     <div class="container section-header">
       <h1>Solicitar turno</h1>
-      <p>Esta pagina es un placeholder para el formulario de turnos. Puedes agregar el formulario en una etapa posterior.</p>
-      <a class="btn btn-primary" href="index.html">Volver a SaludPlus</a>
+      <p>Completa el formulario para reservar tu consulta en SaludPlus.</p>
     </div>
+
+    <form class="turno-form" action="#" method="post" novalidate>
+      <fieldset class="form-fieldset fieldset-paciente">
+        <legend>Datos del Paciente</legend>
+        <div class="form-grid">
+          <label class="form-group" for="nombre">
+            <span>Nombre</span>
+            <input id="nombre" name="nombre" type="text" placeholder="Ingresa tu nombre" required>
+          </label>
+          <label class="form-group" for="apellido">
+            <span>Apellido</span>
+            <input id="apellido" name="apellido" type="text" placeholder="Ingresa tu apellido" required>
+          </label>
+          <label class="form-group" for="dni">
+            <span>DNI</span>
+            <input id="dni" name="dni" type="text" placeholder="Número de documento" required>
+          </label>
+          <label class="form-group" for="email">
+            <span>Correo electrónico</span>
+            <input id="email" name="email" type="email" placeholder="ejemplo@correo.com" required>
+          </label>
+          <label class="form-group" for="telefono">
+            <span>Teléfono</span>
+            <input id="telefono" name="telefono" type="tel" placeholder="+54 11 1234 5678" required>
+          </label>
+          <label class="form-group" for="fechaNacimiento">
+            <span>Fecha de nacimiento</span>
+            <input id="fechaNacimiento" name="fechaNacimiento" type="date" required>
+          </label>
+          <label class="form-group full-width" for="genero">
+            <span>Género</span>
+            <select id="genero" name="genero" required>
+              <option value="">Selecciona género</option>
+              <option value="Masculino">Masculino</option>
+              <option value="Femenino">Femenino</option>
+              <option value="Otro">Otro</option>
+              <option value="Prefiero no especificar">Prefiero no especificar</option>
+            </select>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset class="form-fieldset fieldset-turno">
+        <legend>Datos del Turno</legend>
+        <div class="form-grid">
+          <label class="form-group" for="especialidad">
+            <span>Especialidad</span>
+            <select id="especialidad" name="especialidad" required>
+              <option value="">Selecciona especialidad</option>
+              <option value="Clinica General">Clínica General</option>
+              <option value="Cardiologia">Cardiología</option>
+              <option value="Pediatria">Pediatría</option>
+              <option value="Ginecologia">Ginecología</option>
+              <option value="Traumatologia">Traumatología</option>
+              <option value="Neurologia">Neurología</option>
+            </select>
+          </label>
+          <label class="form-group" for="medico">
+            <span>Médico</span>
+            <select id="medico" name="medico" disabled required>
+              <option value="">Selecciona primero una especialidad</option>
+            </select>
+          </label>
+          <label class="form-group" for="tipoConsulta">
+            <span>Tipo de consulta</span>
+            <select id="tipoConsulta" name="tipoConsulta" required>
+              <option value="">Selecciona tipo de consulta</option>
+              <option value="Primera consulta">Primera consulta</option>
+              <option value="Control">Control</option>
+              <option value="Resultado de estudios">Resultado de estudios</option>
+            </select>
+          </label>
+          <label class="form-group" for="fechaTurno">
+            <span>Fecha del turno</span>
+            <input id="fechaTurno" name="fechaTurno" type="date" required>
+          </label>
+          <label class="form-group" for="horaTurno">
+            <span>Hora del turno</span>
+            <input id="horaTurno" name="horaTurno" type="time" required>
+          </label>
+          <label class="form-group" for="modalidad">
+            <span>Modalidad</span>
+            <select id="modalidad" name="modalidad" required>
+              <option value="">Selecciona modalidad</option>
+              <option value="Presencial">Presencial</option>
+              <option value="Videoconsulta">Videoconsulta</option>
+            </select>
+          </label>
+          <label id="plataformaField" class="form-group full-width" for="plataforma">
+            <span>Plataforma preferida</span>
+            <select id="plataforma" name="plataforma">
+              <option value="">Selecciona plataforma</option>
+              <option value="Zoom">Zoom</option>
+              <option value="Google Meet">Google Meet</option>
+              <option value="Teams">Teams</option>
+            </select>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset class="form-fieldset fieldset-cobertura">
+        <legend>Cobertura Médica</legend>
+        <div class="form-grid">
+          <label class="form-group" for="cobertura">
+            <span>Cobertura</span>
+            <select id="cobertura" name="cobertura" required>
+              <option value="">Selecciona cobertura</option>
+              <option value="OSDE">OSDE</option>
+              <option value="Swiss Medical">Swiss Medical</option>
+              <option value="Galeno">Galeno</option>
+              <option value="IOMA">IOMA</option>
+              <option value="Medicus">Medicus</option>
+              <option value="Sancor Salud">Sancor Salud</option>
+              <option value="Particular">Particular</option>
+            </select>
+          </label>
+          <label id="credencialField" class="form-group" for="numeroCredencial">
+            <span>Número de credencial</span>
+            <input id="numeroCredencial" name="numeroCredencial" type="text" placeholder="Número de credencial" disabled>
+          </label>
+          <label id="planField" class="form-group" for="planCobertura">
+            <span>Plan</span>
+            <input id="planCobertura" name="planCobertura" type="text" placeholder="Nombre del plan" disabled>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset class="form-fieldset fieldset-adicional">
+        <legend>Información Adicional</legend>
+        <div class="form-grid">
+          <label class="form-group full-width" for="primeraVisita">
+            <input id="primeraVisita" name="primeraVisita" type="checkbox">
+            <span>Es la primera vez que consulta en SaludPlus</span>
+          </label>
+          <label id="comoNosConocioField" class="form-group full-width" for="comoNosConocio">
+            <span>Cómo nos conoció</span>
+            <select id="comoNosConocio" name="comoNosConocio">
+              <option value="">Selecciona una opción</option>
+              <option value="Busqueda en internet">Búsqueda en internet</option>
+              <option value="Recomendacion de un conocido">Recomendación de un conocido</option>
+              <option value="Redes sociales">Redes sociales</option>
+              <option value="Otro">Otro</option>
+            </select>
+          </label>
+          <label class="form-group full-width" for="motivoConsulta">
+            <span>Motivo de consulta</span>
+            <textarea id="motivoConsulta" name="motivoConsulta" rows="4" placeholder="Describe brevemente el motivo de la consulta" required></textarea>
+          </label>
+          <label class="form-group full-width" for="estudiosPrevios">
+            <input id="estudiosPrevios" name="estudiosPrevios" type="checkbox">
+            <span>Tiene estudios previos relacionados con la consulta</span>
+          </label>
+          <label id="descripcionEstudiosField" class="form-group full-width" for="descripcionEstudios">
+            <span>Descripción de estudios</span>
+            <textarea id="descripcionEstudios" name="descripcionEstudios" rows="3" placeholder="Describe los estudios previos"></textarea>
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="form-actions">
+        <button class="btn btn-secondary" type="reset">Limpiar formulario</button>
+        <button class="btn btn-primary" type="submit">Solicitar Turno</button>
+      </div>
+    </form>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 SaludPlus. Todos los derechos reservados.</p>
+      <p>Autor: Miguel Cabrera</p>
+    </div>
+  </footer>
+
+  <script src="js/validaciones.js"></script>
 </body>
 </html>
