@@ -189,3 +189,9 @@ const medicosPorEspecialidad = {
  "traumatologia": ["Dr. Ramos, Sergio", "Dr. Herrera, Diego"],
  "neurologia": ["Dr. Molina, Andres", "Dra. Vargas, Cecilia"]
 };
+
+EXPLICACION:
+
+En esta etapa realizamos las validaciones correspondientes por ejemplo si en la seccion de numero de telefono coloca letras 
+no podra avanzar , o si le falta colocar algun dato o doctor con el que quiera atenderse, todas esas validaciones se realizacion
+con exito, ya que js valida todas las entradas correctamente, haciendo que ningun dato falte. esta vez no tuvo ningun fallo

@@ -1,0 +1,35 @@
+.campo-error {
+  border-color: #dc2626 !important;
+  background: rgba(254, 226, 226, 0.8) !important;
+}
+
+.campo-ok {
+  border-color: #16a34a !important;
+  background: rgba(220, 252, 231, 0.8) !important;
+}
+
+.mensaje-error {
+  display: block;
+  margin-top: 0.45rem;
+  font-size: 0.9rem;
+  color: #dc2626;
+}
+
+.confirmacion-turno {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem 1.75rem;
+  border-radius: 22px;
+  border: 1px solid rgba(16, 42, 67, 0.08);
+  background: rgba(220, 252, 231, 0.85);
+  color: #0f5132;
+}
+
+.confirmacion-turno h2 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.3rem;
+}
+
+.confirmacion-turno p {
+  margin: 0.5rem 0;
+}
